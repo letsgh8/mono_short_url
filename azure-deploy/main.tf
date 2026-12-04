@@ -3,5 +3,6 @@ data "azurerm_resource_group" "main" {
 }
 
 output "resource_group" {
-  value = data.azurerm_resource_group.main.name
+  description = "Nazwa istniejącej grupy zasobów kursanta."
+  value       = data.azurerm_resource_group.main.name
 }
